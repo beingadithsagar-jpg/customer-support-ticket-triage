@@ -1,0 +1,37 @@
+id,subject,body
+FF-001,App charged me twice for one burger order,"I placed one order for a chicken burger and fries, but my card shows two identical charges. Please reverse the extra charge."
+FF-002,Order says delivered but I never got it,The app marked my family meal as delivered. Nothing arrived at my door and the restaurant is not answering.
+FF-003,Cannot apply my welcome coupon,I am trying to use the new-user discount at checkout. The code says invalid even though it is still within the expiry date.
+FF-004,Restaurant menu will not load,"The menu page stays blank after I tap the restaurant. I have restarted the app and checked my connection, but it still happens."
+FF-005,Thanks for the quick refund,My order was cancelled by the restaurant and the refund has already reached my account. Appreciate the fast help.
+FF-006,Wrong item in my takeaway bag,I ordered a veggie wrap but received a chicken wrap. I am vegetarian and cannot eat this. Please help urgently.
+FF-007,Cashback missing from wallet,"The offer said I would get ₹50 cashback after paying, but my wallet balance has not changed."
+FF-008,Please update delivery instructions,Could you add 'call when outside' to my delivery instructions? The address is correct.
+FF-009,Payment screen crashes every time,"When I tap Pay Now, the app closes immediately. I have tried UPI and my debit card and cannot place any order."
+FF-010,Food arrived cold and packaging was open,The seal was broken and the food was cold. This is disappointing and I would like a refund.
+EC-011,Refund not received for returned headphones,"The return was picked up six business days ago. The order page says refund completed, but my bank has not received the money."
+EC-012,Tracking has not updated in four days,My laptop shipment has shown the same sorting-centre status for four days. I need to know whether it is delayed.
+EC-013,Product page shows an error,Opening the product page gives a 500 error on both mobile and desktop. Other pages work normally.
+EC-014,Change the email on my account,I no longer use my old email address. Please tell me how to update the login email safely.
+EC-015,Received a damaged coffee machine,The box was crushed and the machine has a cracked water tank. I need a replacement because this was a gift for tomorrow.
+EC-016,Great packaging and fast delivery,The books arrived a day early and were packed really well. Thank you to the team.
+EC-017,Checkout charged shipping despite free delivery,"My cart qualified for free shipping, but ₹99 was added at the final step and charged to my card."
+EC-018,Unable to reset my password,The password reset email never arrives. I checked spam and requested it three times. I am locked out of my account.
+EC-019,Cancel order before it ships,I ordered the wrong size ten minutes ago. Please cancel it before dispatch if possible.
+EC-020,Search filters disappear after selection,Selecting a brand filter refreshes the page and clears all filters. This happens every time on Chrome.
+FT-021,UPI transfer debited but beneficiary not credited,"₹12,500 was debited from my account, but the recipient has not received it. The transaction is marked pending. Please investigate urgently."
+FT-022,Card payment declined but amount is on hold,"My card payment failed at the merchant, but the amount is still showing as pending in the app. Will it be reversed?"
+FT-023,I see a transaction I did not make,There is a card transaction I do not recognize. I did not authorize it. Please secure my account and tell me what to do immediately.
+FT-024,KYC verification keeps failing,"I uploaded a clear identity document, but verification fails with the same error each time. Please help me complete KYC."
+FT-025,Monthly statement download is broken,Tapping Download Statement produces a blank PDF. I need the statement for my records.
+FT-026,How do I increase my transfer limit?,I would like to know the steps and eligibility requirements for increasing my daily transfer limit.
+FT-027,Duplicate debit after ATM withdrawal,"The ATM gave me the cash once, but the app shows two debits for the same withdrawal. Please correct the duplicate entry."
+FT-028,Thank you for resolving my issue,Support helped me update my mobile number and I can sign in again. The process was smooth.
+FT-029,App balance is showing a negative amount,"My available balance suddenly shows -₹3,200 even though I have no pending payments. I cannot use my account."
+FT-030,Need to close my account,I want to permanently close my account. Please explain any remaining-balance or document requirements.
+MX-031,How can I contact a human agent?,I have a general question about the service and would prefer to speak with a support representative.
+MX-032,The help centre link is broken,The Help Centre link in the footer leads to a page-not-found message.
+MX-033,Please correct the spelling of my name,My profile name has a typo. I would like it corrected to match my official documents.
+MX-034,The app is very confusing,I cannot find where to view my previous orders. A simpler order history page would be helpful.
+MX-035,Excellent service,The support agent explained everything clearly and solved my problem. Thank you!
+MX-036,I have been waiting for a response,I submitted a question yesterday and have not heard back. Could someone provide an update?
