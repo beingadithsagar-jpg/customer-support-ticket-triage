@@ -1,7 +1,11 @@
+
 from fastapi import FastAPI, HTTPException, UploadFile, File
-from app.schemas import TicketInput, TriageResult
+from fastapi.responses import Response
+
+from app.schemas import TicketInput
 from app.triage import classify_ticket
 from app.bulk import process_csv
+from app.export import export_to_csv
 
 
 app = FastAPI(
@@ -22,15 +26,12 @@ def home():
 # Health check endpoint
 @app.get("/health")
 def health_check():
-    return {
-        "status": "healthy"
-    }
+    return {"status": "healthy"}
 
 
-# Single ticket classification endpoint
-@app.post("/triage", response_model=TriageResult)
+# Single ticket classification
+@app.post("/triage")
 def triage_ticket(ticket: TicketInput):
-
     try:
         return classify_ticket(ticket)
 
@@ -47,24 +48,18 @@ def triage_ticket(ticket: TicketInput):
         )
 
 
-# Bulk CSV classification endpoint
+# Bulk CSV ticket classification
 @app.post("/triage/bulk")
 def bulk_triage(file: UploadFile = File(...)):
 
     if not file.filename or not file.filename.lower().endswith(".csv"):
         raise HTTPException(
             status_code=400,
-            detail="Only CSV files are allowed"
+            detail="Please upload a CSV file"
         )
 
     try:
-        content = file.file.read(1024 * 1024 + 1)
-
-        if len(content) > 1024 * 1024:
-            raise HTTPException(
-                status_code=413,
-                detail="CSV file exceeds 1 MB"
-            )
+        content = file.file.read()
 
         if not content:
             raise HTTPException(
@@ -88,3 +83,22 @@ def bulk_triage(file: UploadFile = File(...)):
             status_code=500,
             detail="Bulk ticket classification failed"
         )
+
+    finally:
+        file.file.close()
+
+
+# Export classified results to CSV
+@app.post("/export")
+def export_results(results: list[dict]):
+
+    csv_content = export_to_csv(results)
+
+    return Response(
+        content=csv_content.encode("utf-8-sig"),
+        media_type="text/csv",
+        headers={
+            "Content-Disposition":
+            "attachment; filename=classified_tickets.csv"
+        }
+    )
